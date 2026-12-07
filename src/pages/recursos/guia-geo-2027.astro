@@ -1,0 +1,153 @@
+---
+import Base from "@/layouts/Base.astro";
+
+const title = "AI-Ready Web 2027";
+const description = "Guía gratuita de Pixvo con 55 técnicas de SEO, GEO y AEO para mejorar la visibilidad de tu empresa en buscadores tradicionales y respuestas de inteligencia artificial.";
+const endpoint = import.meta.env.PUBLIC_EBOOK_LEAD_ENDPOINT || "";
+const chapters = [
+  { title: "Arquitectura web preparada para IA", text: "Rastreo, indexación, HTML semántico, renderizado y datos estructurados: qué revisar antes de invertir en contenido." },
+  { title: "Contenido que responde y aporta evidencia", text: "Búsquedas conversacionales, Query Fan-Out, estadísticas, fuentes, casos de éxito y relevancia semántica." },
+  { title: "Autoridad y reputación digital", text: "Entidades, referencias independientes, reseñas, comunidades y análisis de las fuentes que citan a tus competidores." },
+  { title: "Medición y estrategia", text: "Auditoría de 100 puntos, seguimiento de citas y recomendaciones, conversiones y un plan de seis semanas." },
+];
+const questions = [
+  { q: "¿Qué es GEO?", a: "Generative Engine Optimization es el conjunto de prácticas orientadas a mejorar la visibilidad de contenidos y marcas en las respuestas de motores generativos. Complementa el SEO tradicional." },
+  { q: "¿Necesito conocimientos de programación?", a: "No para comprender la estrategia. Los ejemplos técnicos permiten trabajar junto con tu equipo de desarrollo o agencia." },
+  { q: "¿La guía garantiza aparecer en ChatGPT o Gemini?", a: "No. Distingue prácticas documentadas, estudios experimentales e hipótesis. Ninguna técnica garantiza una cita o recomendación." },
+  { q: "¿Cuánto cuesta?", a: "La guía es gratuita. Puedes solicitarla sin contratar ningún servicio de Pixvo." },
+];
+---
+<Base title={title} meta_title="Guía GEO, SEO y AEO 2027 gratis | Pixvo" description={description} breadcrumbLabel="Guía GEO 2027" schema={{ kind: "creativeWork" }}>
+  <section class="section-ph relative overflow-hidden geo-hero">
+    <div class="container">
+      <div class="geo-grid">
+        <div>
+          <p class="geo-kicker">PIXVO · GUÍA GRATUITA · EDICIÓN 2027</p>
+          <h1>¿Tu empresa está preparada para las búsquedas con inteligencia artificial?</h1>
+          <p class="geo-intro">Aprende a adaptar tu web para que Google y los motores de IA puedan descubrir, interpretar y utilizar mejor tu contenido. Una guía práctica que separa la evidencia de las promesas.</p>
+          <div class="geo-stats"><div><strong>55</strong><span>técnicas</span></div><div><strong>28</strong><span>páginas</span></div><div><strong>6</strong><span>semanas de implementación</span></div></div>
+          <a class="btn btn-primary" href="#solicitar-guia">Conseguir la guía gratuita</a>
+          <p class="geo-note">PDF en español · Para empresas, profesionales y equipos de marketing.</p>
+        </div>
+        <div class="geo-book" aria-hidden="true">
+          <span>PIXVO / INSIGHTS</span><div class="geo-orbit"></div>
+          <div><div class="geo-book-title">AI-Ready<br/>Web 2027</div><p>SEO · GEO · AEO</p><hr/><p>55 técnicas para la era de las búsquedas generativas</p></div><small>EDICIÓN 2027 · PIXVO.TECH</small>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <p class="geo-kicker">LO QUE VAS A APRENDER</p>
+      <h2>De la visibilidad en Google a las respuestas de IA</h2>
+      <p class="geo-intro">No se trata de instalar un plugin ni de perseguir trucos. Se trata de construir una web útil, accesible y respaldada por información que pueda verificarse.</p>
+      <div class="geo-chapters">
+        {chapters.map((chapter, i) => <article class="geo-card"><span class="geo-kicker">0{i+1}</span><h3>{chapter.title}</h3><p>{chapter.text}</p></article>)}
+      </div>
+    </div>
+  </section>
+  <section class="section geo-form-section" id="solicitar-guia">
+    <div class="container geo-grid">
+      <div>
+        <p class="geo-kicker">DESCARGABLE GRATUITO</p>
+        <h2>Empieza a preparar tu web para las búsquedas de 2027</h2>
+        <p class="geo-intro">Recibe el ebook de Pixvo y utiliza el modelo de auditoría para identificar qué cambios merece la pena priorizar. Incluye ejemplos prácticos, referencias y una hoja de ruta.</p>
+        <p>Para dueños de empresas, responsables de marketing, agencias y desarrolladores.</p>
+      </div>
+      <div class="geo-card geo-form-card">
+        <h3>Solicita tu ejemplar</h3>
+        <form id="geo-lead-form" data-endpoint={endpoint}>
+          <label for="geo-name">Nombre</label>
+          <input class="form-input w-full" id="geo-name" name="name" type="text" autocomplete="given-name" required maxlength="100"/>
+          <label for="geo-email">Correo electrónico</label>
+          <input class="form-input w-full" id="geo-email" name="email" type="email" autocomplete="email" required maxlength="254"/>
+          <p class="geo-note">Utilizaremos estos datos para gestionar tu solicitud. Consulta nuestra <a href="/legal/politica-de-privacidad">política de privacidad</a>.</p>
+          {endpoint ? <label class="geo-checkbox"><input name="marketing" type="checkbox"/> Deseo recibir novedades y contenidos educativos de Pixvo (opcional).</label> : <p class="geo-note">Al continuar, se abrirá WhatsApp con tu solicitud. Podrás revisar y enviar el mensaje para coordinar la entrega.</p>}
+          <button class="btn btn-primary w-full" type="submit">{endpoint ? "Solicitar guía gratuita" : "Solicitar por WhatsApp"}</button>
+          <p id="geo-status" role="status" aria-live="polite" class="geo-note"></p>
+        </form>
+        <noscript><p>Solicita la guía en <a href="mailto:info@pixvo.tech?subject=Gu%C3%ADa%20AI-Ready%20Web%202027">info@pixvo.tech</a>.</p></noscript>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2>Preguntas frecuentes</h2>
+      <div class="geo-faq">
+      {questions.map(({q,a}) => <details><summary>{q}</summary><p>{a}</p></details>)}
+      </div>
+      <p class="geo-note">¿Buscas ayuda para implementar estas técnicas? <a href="/mx/contacto">Contacta con Pixvo.</a></p>
+    </div>
+  </section>
+</Base>
+<style>
+.geo-hero{background:radial-gradient(ellipse at 80% 30%,color-mix(in srgb,var(--color-primary) 21%,transparent),transparent 62%)}
+.geo-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);align-items:center}
+.geo-kicker{font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--color-secondary);margin-bottom:1.1rem}
+.geo-hero h1{font-size:clamp(2.3rem,5vw,4.7rem);line-height:1.08;letter-spacing:-.04em;margin:0 0 1.4rem}
+.geo-intro{font-size:clamp(1rem,1.6vw,1.2rem);line-height:1.7;margin:1rem 0 1.7rem;max-width:65ch}
+.geo-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin:2rem 0}
+.geo-stats div{display:flex;flex-direction:column;gap:.2rem}
+.geo-stats strong{font-size:2rem;line-height:1;color:var(--color-secondary)}
+.geo-stats span{font-size:.85rem}
+.geo-note{font-size:.88rem;line-height:1.6;margin-top:1rem}
+.geo-note a{text-decoration:underline;text-underline-offset:.2em}
+.geo-book{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:3/4;width:min(100%,23rem);margin:auto;display:flex;flex-direction:column;justify-content:space-between;padding:2rem;background:linear-gradient(150deg,#101a29,#0a1220 55%,#203647);border:1px solid #5c7b83;border-left:8px solid #1d3545;border-radius:8px 16px 16px 8px;color:#f5fafb;box-shadow:1.2rem 1.5rem 3.5rem #0005}
+.geo-book>span,.geo-book>small{font-size:.75rem;letter-spacing:.16em;color:#a8e8d2}
+.geo-book-title{font-size:clamp(2rem,5vw,3.3rem);font-weight:800;line-height:1.05;letter-spacing:-.04em}
+.geo-book p{margin:1rem 0;color:#c5dce2}
+.geo-orbit{position:absolute;z-index:-1;width:20rem;height:20rem;top:-3rem;right:-8rem;border-radius:50%;border:1px solid #a8e8d270;box-shadow:0 0 0 1rem #a8e8d212,0 0 0 3rem #a8e8d20a}
+.geo-chapters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.geo-card{border:1px solid var(--color-border);background:var(--color-light);border-radius:1.25rem;padding:clamp(1.25rem,3vw,2rem)}
+.geo-card h3{font-size:1.3rem;margin:.5rem 0 .8rem}
+.geo-card p{line-height:1.65}
+.geo-form-section{scroll-margin-top:6rem;background:color-mix(in srgb,var(--color-primary) 8%,transparent)}
+.geo-form-card form{display:grid;gap:.8rem}
+.geo-form-card label{font-weight:600}
+.geo-checkbox{display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem}
+.geo-checkbox input{margin-top:.35rem}
+.geo-faq{max-width:65ch;margin:1.5rem 0}
+.geo-faq details{padding:1rem 0;border-bottom:1px solid var(--color-border)}
+.geo-faq summary{cursor:pointer;font-weight:600}
+.geo-faq p{padding:.7rem 0;line-height:1.65}
+@media(max-width:767px){.geo-grid,.geo-chapters{grid-template-columns:1fr}.geo-book{width:min(80%,18rem)}}
+</style>
+<script>
+  const form = document.querySelector<HTMLFormElement>("#geo-lead-form");
+  const status = document.querySelector<HTMLElement>("#geo-status");
+  const event = (name: string, extra: Record<string,string> = {}) => {
+    const w = window as Window & { dataLayer?: Record<string, unknown>[] };
+    (w.dataLayer = w.dataLayer || []).push({ event: name, lead_magnet: "ai_ready_web_2027", ...extra });
+  };
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    const name = String(data.get("name") || "").trim();
+    const email = String(data.get("email") || "").trim();
+    if (!name) { if(status) status.textContent = "Ingresa tu nombre."; return; }
+    const endpoint = form.dataset.endpoint;
+    const attribution = Object.fromEntries(["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].map(k=>[k,new URLSearchParams(location.search).get(k)?.slice(0,150)||""]));
+    const button = form.querySelector<HTMLButtonElement>("button[type=submit]");
+    if(button) button.disabled = true;
+    if(status) status.textContent = "";
+    try {
+      if(endpoint) {
+        const response = await fetch(endpoint, {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name,email,marketing_consent:data.get("marketing")==="on",lead_magnet:"ai_ready_web_2027",...attribution})});
+        if(!response.ok) throw new Error("request_failed");
+        const result = await response.json();
+        if(result.ok !== true) throw new Error("invalid_response");
+        event("generate_lead");
+        if(status) status.textContent = "Solicitud recibida. Revisa tu correo electrónico para recibir la guía.";
+        form.reset();
+      } else {
+        const message = ["Hola Pixvo, quiero solicitar el ebook gratuito AI-Ready Web 2027.", "Nombre: "+name, "Correo: "+email, ...Object.entries(attribution).filter(([,v])=>v).map(([k,v])=>k+": "+v)].join("\n");
+        event("ebook_whatsapp_intent");
+        if(status) status.textContent = "Abriendo WhatsApp. Confirma el envío del mensaje para solicitar la guía.";
+        location.assign("https://wa.me/393921425033?text="+encodeURIComponent(message));
+      }
+    } catch {
+      if(status) status.textContent = "No se pudo enviar la solicitud. Inténtalo de nuevo o escribe a info@pixvo.tech.";
+    } finally { if(button) button.disabled = false; }
+  });
+</script>
