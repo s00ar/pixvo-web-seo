@@ -544,6 +544,17 @@ export const MARKET_ENTITIES = {
 
 /** URLs globales con intención propia declarada. */
 export const GLOBAL_ENTITIES = {
+  "/recursos/guia-geo-2027": {
+    cluster: "seo-geo-aeo",
+    primary_keyword: "guía GEO 2027",
+    secondary_keywords: S("ebook SEO GEO AEO", "optimización para búsquedas con IA", "guía de posicionamiento en inteligencia artificial"),
+    intent: "informacional",
+    funnel: "MOFU",
+    page_type: "landing-lead-magnet",
+    priority: "0.8",
+    conversion: "solicitar-ebook",
+    parent_url: "/",
+  },
   "/": {
     cluster: "marca",
     // Home global = selector de mercado + marca. Sin keywords comerciales.
