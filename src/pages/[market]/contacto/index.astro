@@ -208,7 +208,7 @@ const contactData: Contact = contact.data;
         "Consulta:",
         `${formData.get("message") ?? ""}`,
       ].join("\n");
-      if (form.checkValidity()) trackMarketingIntent("contact_whatsapp_intent", "contact_form");
+      if (form?.checkValidity()) trackMarketingIntent("contact_whatsapp_intent", "contact_form");
       showSuccess();
       window.location.assign(
         `https://wa.me/393921425033?text=${encodeURIComponent(mensaje)}`,
