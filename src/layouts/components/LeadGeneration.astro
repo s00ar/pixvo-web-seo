@@ -138,7 +138,7 @@ const { lead_generation } = Astro.props;
         `Nombre: ${nombre}`,
         `Correo: ${correo}`,
       ].join("\n");
-      if (form.checkValidity()) trackMarketingIntent("ebook_whatsapp_intent", "ebook_form");
+      if (form?.checkValidity()) trackMarketingIntent("ebook_whatsapp_intent", "ebook_form");
       showSuccess();
       window.location.assign(
         `https://wa.me/393921425033?text=${encodeURIComponent(mensaje)}`,
