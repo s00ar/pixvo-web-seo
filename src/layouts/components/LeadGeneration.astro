@@ -91,6 +91,7 @@ const { lead_generation } = Astro.props;
 </section>
 
 <script>
+  import { trackMarketingIntent } from "@/lib/utils/marketingTracking";
   const form = document.getElementById("lead-form") as HTMLFormElement | null;
   const submitBtn = document.getElementById("lead-submit") as HTMLButtonElement | null;
   const submitLabel = document.getElementById("lead-submit-label");
@@ -137,6 +138,7 @@ const { lead_generation } = Astro.props;
         `Nombre: ${nombre}`,
         `Correo: ${correo}`,
       ].join("\n");
+      if (form.checkValidity()) trackMarketingIntent("ebook_whatsapp_intent", "ebook_form");
       showSuccess();
       window.location.assign(
         `https://wa.me/393921425033?text=${encodeURIComponent(mensaje)}`,
