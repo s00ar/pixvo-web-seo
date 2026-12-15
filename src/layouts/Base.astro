@@ -224,6 +224,12 @@ const schemaDescription = plainify(
       schema={schema}
     />
 
+    <!-- Marketing intent events; collection and consent are managed in GTM. -->
+    <script>
+      import { initMarketingLinkTracking } from "@/lib/utils/marketingTracking";
+      initMarketingLinkTracking();
+    </script>
+
     <!-- Main UI interactions -->
     <script is:inline defer src="/scripts/main.js"></script>
 

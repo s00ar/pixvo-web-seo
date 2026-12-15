@@ -154,6 +154,7 @@ const contactData: Contact = contact.data;
 </Base>
 
 <script>
+  import { trackMarketingIntent } from "@/lib/utils/marketingTracking";
   const form = document.getElementById(
     "contact-form",
   ) as HTMLFormElement | null;
@@ -207,6 +208,7 @@ const contactData: Contact = contact.data;
         "Consulta:",
         `${formData.get("message") ?? ""}`,
       ].join("\n");
+      if (form?.checkValidity()) trackMarketingIntent("contact_whatsapp_intent", "contact_form");
       showSuccess();
       window.location.assign(
         `https://wa.me/393921425033?text=${encodeURIComponent(mensaje)}`,
