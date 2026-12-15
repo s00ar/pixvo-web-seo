@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent, ReactNode } from "react";
+import { trackMarketingIntent } from "@/lib/utils/marketingTracking";
 
 /**
  * Formulario de diagnóstico en 3 pasos. No envía datos a ningún servidor:
@@ -201,6 +202,9 @@ export default function DiagnosisForm({
       sessionStorage.removeItem(storageKey);
     } catch {
       /* ignorado */
+    }
+    if (step === 2 && [0, 1, 2].every((index) => !Object.keys(validate(index)).length)) {
+      trackMarketingIntent("diagnosis_whatsapp_intent", "diagnosis_form");
     }
     window.location.assign(
       `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`,
