@@ -7,8 +7,8 @@ import { defineConfig, fontProviders } from "astro/config";
 import remarkCollapse from "remark-collapse";
 import remarkToc from "remark-toc";
 import sharp from "sharp";
-import config from "./src/config/config.json";
-import theme from "./src/config/theme.json";
+import config from "./src/config/config.json" with { type: "json" };
+import theme from "./src/config/theme.json" with { type: "json" };
 
 // Helper to parse font string format: "FontName:wght@400;500;600;700"
 function parseFontString(fontStr) {

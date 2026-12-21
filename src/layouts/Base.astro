@@ -196,6 +196,22 @@ const schemaDescription = plainify(
     />
     <meta name="twitter:card" content="summary_large_image" />
 
+    <!-- Metricool tracker -->
+    <script is:inline>
+      function loadScript(a) {
+        var b = document.getElementsByTagName("head")[0],
+          c = document.createElement("script");
+        (c.type = "text/javascript"),
+          (c.src = "https://tracker.metricool.com/resources/be.js"),
+          (c.onreadystatechange = a),
+          (c.onload = a),
+          b.appendChild(c);
+      }
+      loadScript(function () {
+        beTracker.t({ hash: "9027839551d6218c165487c09ac69d53" });
+      });
+    </script>
+
     <!-- GSAP CDN -->
     <script
       is:inline
