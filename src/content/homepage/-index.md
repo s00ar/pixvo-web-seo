@@ -54,52 +54,45 @@ our_features:
   items:
     - logo: "/images/features-menu-icon.svg"
       title: "SEO para PyMEs"
+      description: "Mejoramos la presencia orgánica de tu empresa con una estrategia adaptada a tus servicios, mercado y objetivos comerciales."
       is_starred: true
     - logo: "/images/features-menu-icon.svg"
       title: "SEO para WordPress"
+      description: "Optimizamos la estructura, indexación y contenido de tu sitio WordPress para facilitar su rastreo y posicionamiento."
       is_starred: false
     - logo: "/images/features-menu-icon.svg"
       title: "Contenido con enfoque SEO"
+      description: "Creamos y optimizamos contenidos útiles que responden a la intención de búsqueda de tus potenciales clientes."
       is_starred: false
     - logo: "/images/features-menu-icon.svg"
       title: "Automatización de procesos"
+      description: "Conectamos herramientas y sistemas para reducir tareas manuales y ordenar el trabajo de tu equipo."
       is_starred: false
     - logo: "/images/features-menu-icon.svg"
       title: "Automatización de marketing"
+      description: "Integramos campañas, formularios y CRM para que la información comercial llegue a quien la necesita."
       is_starred: false
     - logo: "/images/features-menu-icon.svg"
       title: "Seguimiento de leads"
+      description: "Organizamos las consultas y oportunidades de venta para darles seguimiento sin perder información ni contactos."
       is_starred: false
     - logo: "/images/features-menu-icon.svg"
       title: "Analítica digital"
+      description: "Configuramos mediciones y eventos de conversión para entender qué canales y páginas generan oportunidades reales."
       is_starred: false
     - logo: "/images/features-menu-icon.svg"
       title: "Optimización de WordPress"
+      description: "Mejoramos rendimiento, mantenimiento y experiencia de uso de sitios y tiendas WordPress."
       is_starred: false
     - logo: "/images/features-menu-icon.svg"
       title: "Optimización de conversión (CRO)"
+      description: "Detectamos fricciones en páginas, formularios y recorridos de compra para facilitar que las visitas se conviertan en consultas."
       is_starred: false
 
 testimonial_quote:
   enable: true
   title: "Un caso <strong>cuantificable</strong> dentro de Pixvo Growth System"
   quote: "En Microcuotas, el sistema sostuvo más de 5.600 leads semanales, con cerca de 400 leads calificados por semana y un costo por lead menor a USD 0,10."
-
-single_testimonial:
-  enable: true
-  stats:
-    - value: "5.600+"
-      label: "Leads semanales (Microcuotas)"
-    - value: "<USD 0,10"
-      label: "Costo por lead"
-    - value: "3 / 6 meses"
-      label: "Periodos de garantía de tráfico"
-  # NOTA: testimonio de empresa ficticia (placeholder). Reemplazar por un testimonio real verificado antes de publicar en producción.
-  testimonial:
-    quote: "Pixvo entendió la complejidad del proyecto y la convirtió en una experiencia digital clara, rápida y fácil de mantener."
-    avatar: "/images/peoples/testimonial-avatar-2.png"
-    name: "Mariana Escalante"
-    company: "Dirección de producto · Ferretería Valdehierro"
 
 growth_process:
   enable: true

@@ -19,6 +19,7 @@ export async function getStaticPaths() {
 const { market } = Astro.params;
 const { study } = Astro.props;
 const studyData = study.data;
+const preserveScreenshot = study.id === "microcuotas";
 
 // El contenido de los casos se comparte entre mercados y escribe sus enlaces
 // internos hacia /mx/; se reescriben al mercado que se está navegando.
@@ -62,12 +63,12 @@ const localize = (html: string) =>
   <section class="pb-8 relative z-10">
     <div class="container">
       <div
-        class="relative rounded-3xl overflow-hidden bg-light aspect-video lg:aspect-1000/520"
+        class={`relative rounded-3xl overflow-hidden bg-light ${preserveScreenshot ? "aspect-1334/850" : "aspect-video lg:aspect-1000/520"}`}
       >
         <ImageMod
           src={studyData.image!}
-          alt={studyData.title}
-          class="w-full h-full object-cover opacity-80"
+          alt={studyData.image_alt ?? studyData.title}
+          class={`w-full h-full ${preserveScreenshot ? "object-contain" : "object-cover opacity-80"}`}
           sizes="(max-width: 1024px) 100vw, 1000px"
           priority
         />
@@ -107,8 +108,8 @@ const localize = (html: string) =>
         <div class="relative">
           <ImageMod
             src={studyData?.overview?.image!}
-            alt="Resumen del proyecto"
-            class="w-full h-auto rounded-3xl object-cover aspect-630/418"
+            alt={studyData?.overview?.image_alt ?? "Resumen del proyecto"}
+            class={`w-full h-auto rounded-3xl ${preserveScreenshot ? "object-contain" : "object-cover aspect-630/418"}`}
           />
         </div>
         <div>
@@ -206,8 +207,8 @@ const localize = (html: string) =>
           <div class="order-1 lg:order-2">
             <ImageMod
               src={studyData?.solution?.image!}
-              alt="Solución implementada"
-              class="w-full h-auto rounded-3xl object-cover aspect-630/420"
+              alt={studyData?.solution?.image_alt ?? "Solución implementada"}
+              class={`w-full h-auto rounded-3xl ${preserveScreenshot ? "object-contain" : "object-cover aspect-630/420"}`}
             />
           </div>
         </div>

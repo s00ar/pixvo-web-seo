@@ -14,7 +14,7 @@ const { our_features } = Astro.props;
     <div class="section-container">
       <div class="section-intro centralize">
         <h2 class="title hasHighlight" set:html={our_features.title} />
-        <p class="subtitle">{our_features.content}</p>
+        <p class="subtitle">{our_features.content ?? our_features.subtitle}</p>
       </div>
       <div class="section-content">
         <div
@@ -25,6 +25,7 @@ const { our_features } = Astro.props;
               <FeatureCard
                 logo={item.logo}
                 title={item.title}
+                description={item.description}
                 is_starred={item.is_starred}
               />
             ))

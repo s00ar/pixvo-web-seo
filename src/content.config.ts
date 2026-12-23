@@ -59,6 +59,7 @@ const aboutCollection = defineCollection({
         z.object({
           logo: z.string(),
           title: z.string(),
+          description: z.string(),
           is_starred: z.boolean(),
         }),
       ),
@@ -156,6 +157,7 @@ const homepageCollection = defineCollection({
         z.object({
           logo: z.string(),
           title: z.string(),
+          description: z.string(),
           is_starred: z.boolean(),
         }),
       ),
@@ -165,16 +167,6 @@ const homepageCollection = defineCollection({
       badge: z.string().optional(),
       title: z.string(),
       quote: z.string(),
-    }),
-    single_testimonial: z.object({
-      enable: z.boolean(),
-      stats: z.array(z.object({ value: z.string(), label: z.string() })),
-      testimonial: z.object({
-        quote: z.string(),
-        avatar: z.string(),
-        name: z.string(),
-        company: z.string(),
-      }),
     }),
     growth_process: z.object({
       enable: z.boolean(),
@@ -338,6 +330,7 @@ const caseStudyCollection = defineCollection({
         content: z.string(),
       })
       .optional(),
+    image_alt: z.string().optional(),
     thumbnail: z.string().optional(),
     logo: z.string().optional(),
     company: z.string().optional(),
@@ -353,6 +346,7 @@ const caseStudyCollection = defineCollection({
     overview: z
       .object({
         image: z.string(),
+        image_alt: z.string().optional(),
         title: z.string(),
         content: z.string(),
       })
@@ -372,6 +366,7 @@ const caseStudyCollection = defineCollection({
     solution: z
       .object({
         image: z.string(),
+        image_alt: z.string().optional(),
         title: z.string(),
         content: z.string(),
         items: z.array(z.string()),

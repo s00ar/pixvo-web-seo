@@ -47,29 +47,38 @@ core_values:
   items:
     - logo: "/images/icons/innovation.svg"
       title: "Simplicidad primero"
+      description: "Priorizamos soluciones claras, mantenibles y proporcionadas a las necesidades de cada negocio."
       is_starred: false
     - logo: "/images/icons/security.svg"
       title: "Seguridad y buenas prácticas"
+      description: "Aplicamos buenas prácticas de desarrollo y protección de datos en cada etapa del proyecto."
       is_starred: false
     - logo: "/images/icons/collaboration.svg"
       title: "Foco local en cada mercado"
+      description: "Adaptamos las soluciones al contexto y las necesidades de empresas en Argentina, México y España."
       is_starred: false
     - logo: "/images/icons/result-driven.svg"
       title: "Decisiones orientadas a resultados"
+      description: "Definimos objetivos y usamos datos verificables para orientar las mejoras de cada proyecto."
       is_starred: false
     - logo: "/images/icons/creativity.svg"
       title: "Crecimiento automatizado"
+      description: "Integramos procesos y herramientas para reducir tareas repetitivas y sostener la operación."
       is_starred: true
     - logo: "/images/icons/innovation.svg"
       title: "Cerca del cliente"
+      description: "Trabajamos con comunicación directa y entregas alineadas con los objetivos del negocio."
       is_starred: false
     - logo: "/images/icons/membership.svg"
       title: "Sin costos ocultos"
+      description: "Delimitamos el alcance de cada servicio y comunicamos la inversión antes de implementar cambios."
       is_starred: false
     - logo: "/images/icons/starred-folder.svg"
       title: "Soporte confiable"
+      description: "Acompañamos al equipo con mantenimiento y soporte según las condiciones acordadas."
       is_starred: false
     - logo: "/images/features-menu-icon.svg"
       title: "Mejora continua"
+      description: "Revisamos el desempeño de las soluciones para detectar nuevas oportunidades de optimización."
       is_starred: false
 ---

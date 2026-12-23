@@ -10,8 +10,9 @@ page_header:
   title: "Microcuotas"
   content: "Un funnel de crédito que precalifica, valida, clasifica e integra un volumen semanal alto antes de la intervención comercial."
 
-image: "/images/case-study/microcuotas/microcuotas-1536.png"
-thumbnail: "/images/case-study/microcuotas/microcuotas-768.png"
+image: "/images/case-study/microcuotas/microcuotas-home-2026-12.webp"
+image_alt: "Nueva portada de Microcuotas con simulador de solicitud en línea y opciones de atención"
+thumbnail: "/images/case-study/microcuotas/microcuotas-home-2026-12.webp"
 logo: "/images/isotipo.png"
 company: "Microcuotas"
 badge: "Servicios financieros"
@@ -38,7 +39,8 @@ client_info:
     icon: "/images/icons/careerdevelopment.svg"
 
 overview:
-  image: "/images/case-study/microcuotas/microcuotas-1024.png"
+  image: "/images/case-study/microcuotas/microcuotas-home-2026-12.webp"
+  image_alt: "Portada actualizada de Microcuotas con simulador y condiciones sujetas a evaluación"
   title: "Resumen"
   content: |
     Microcuotas necesitaba transformar un proceso manual de gran volumen en un recorrido trazable. La solución conecta captación, formulario, reglas de validación, clasificación y CRM para que el equipo comercial reciba oportunidades mucho más filtradas.
@@ -58,7 +60,8 @@ challenges:
     avatar: "/images/isotipo.png"
 
 solution:
-  image: "/images/case-study/microcuotas/microcuotas-1024.png"
+  image: "/images/case-study/microcuotas/microcuotas-proceso-2026-12.webp"
+  image_alt: "Sección Cómo funciona del sitio Microcuotas: solicitud, validación de identidad, firma y recepción del dinero"
   title: "Solución"
   content: |
     Se construyó un flujo React con formulario multipaso, validaciones progresivas de CUIL, teléfono y correo, reglas crediticias y escenarios BCRA. Firestore conserva el estado y un entorno de administración permite filtrar, exportar, revisar métricas y gestionar aprobaciones o rechazos.
